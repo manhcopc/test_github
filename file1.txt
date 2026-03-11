@@ -4,7 +4,6 @@
 This is a sample project to practice using GitHub.
 
 ## Features
-- Feature 1: User authentication
 - Feature 2: Data management
 - Feature 3: Reporting
 
