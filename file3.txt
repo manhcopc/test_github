@@ -1,0 +1,25 @@
+# Changelog
+
+## [1.0.0] - 2024-01-15
+### Added
+- Initial release of the project
+- User registration and login
+- Dashboard with basic analytics
+
+### Fixed
+- N/A
+
+## [0.2.0] - 2024-01-10
+### Added
+- Database connection setup
+- Basic API structure
+
+### Changed
+- Updated project dependencies
+- Refactored folder structure
+
+## [0.1.0] - 2024-01-05
+### Added
+- Project initialization
+- README file
+- Basic configuration files

@@ -1,0 +1,18 @@
+# TODO List
+
+## Sprint 1
+- [x] Setup project repository
+- [x] Create initial project structure
+- [ ] Add unit tests
+- [ ] Configure CI/CD pipeline
+
+## Sprint 2
+- [ ] Implement login page
+- [ ] Create database schema
+- [ ] Build REST API endpoints
+- [ ] Write API documentation
+
+## Bugs
+- Bug #101: Login button not responsive on mobile
+- Bug #102: Timeout error when loading large datasets
+- Bug #103: Incorrect date format in reports
